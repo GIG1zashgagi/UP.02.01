@@ -87,6 +87,8 @@
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
     <None Include=".gitignore" />
+    <None Include="docs\Algorithm.pdf" />
+    <None Include="docs\ER.pdf" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
@@ -95,6 +97,20 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="images\icon.ico" />
+    <Resource Include="images\icon.png" />
+    <Resource Include="images\picture.png" />
+    <Resource Include="images\product-1.jpg" />
+    <Resource Include="images\product-2.jpg" />
+    <Resource Include="images\product-3.jpg" />
+    <Resource Include="images\product-4.jpg" />
+    <Resource Include="images\product-5.jpg" />
+    <Resource Include="images\product-6.jpg" />
+    <Resource Include="images\product-7.jpg" />
+    <Resource Include="images\product-8.jpg" />
+    <Resource Include="images\product-9.jpg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
